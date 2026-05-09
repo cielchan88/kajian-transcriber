@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Kajian Transcriber</string>
+    <string name="record_start">Start</string>
+    <string name="record_pause">Pause</string>
+    <string name="record_resume">Resume</string>
+    <string name="record_stop">Stop</string>
+    <string name="save_title">Save session</string>
+    <string name="search_hint">Search transcripts</string>
+    <string name="settings_font_size">Font size</string>
+    <string name="settings_cloud_mode">Use cloud Whisper API</string>
+    <string name="lang_id">ID</string>
+    <string name="lang_ar">AR</string>
+    <string name="export_txt">Export .txt</string>
+    <string name="export_docx">Export .docx</string>
+    <string name="permission_required">Microphone permission required</string>
+    <string name="recording_notification">Transcribing kajian…</string>
+    <string name="recording_channel_name">Recording</string>
+</resources>
